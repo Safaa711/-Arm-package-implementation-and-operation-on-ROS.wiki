@@ -1,4 +1,3 @@
-Welcome to the -Arm-package-implementation-and-operation-on-ROS wiki!
 Steps:
 1- Download Virtual Box version 6.
 2- Install Ubuntu 18.04
