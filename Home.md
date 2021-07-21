@@ -6,13 +6,11 @@ Steps:
 
 3- Running Ubuntu on Virtual Box.
 
-4- Install and Run Ubuntu.
+4- Lunch ROS Melodic.
 
-5- Lunch ROS Melodic.
+5- Install Catkin workspace.
 
-6- Install Catkin workspace.
-
-7- Lunch Rviz simulator with joint state publisher.
+6- Lunch Rviz simulator with joint state publisher.
 
 ![image](https://user-images.githubusercontent.com/85526390/126322123-a0880615-69b5-407f-8dcb-cb1cc10dbdf4.png)
 
