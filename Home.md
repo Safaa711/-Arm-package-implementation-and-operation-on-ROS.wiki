@@ -10,7 +10,7 @@ Steps:
 
 5- Install Catkin workspace.
 
-6- Install arduino_robot_arm package.
+6- Install robot arm package.
 
 7- Lunch Rviz simulator with joint state publisher.
 
